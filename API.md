@@ -16,7 +16,7 @@ local lsfdd = LibStub("LibSFDropDown-1.1")
 ```lua
 local button = lsfdd:CreateButton([parent[, width]])
 ```
-Creates a button with DropDownButtonMixin applied.
+Creates a button with [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) applied.
 | Arg    | Type   | Description              |
 | ------ | ------ | ------------------------ |
 | parent | frame  | the parent of the button |
