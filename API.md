@@ -221,39 +221,40 @@ Adds a button to the menu.
 ## Info table
 
 It's a table with arguments:
-| Arg   | Value   | Description |
-| text |
-| value |
-| func |
-| checked |
-| isNotRadio |
-| notCheckable |
-| isTitle |
-| disabled |
-| hasArrow |
-| keepShownOnClick |
-| arg1 |
-| arg2 |
-| icon |
-| iconInfo |
-| indent |
-| remove |
-| order |
-| r |
-| g |
-| b |
-| swatchFunc |
-| hasOpacity |
-| opacity |
-| opacityFunc |
-| cancelFunc |
-| justifyH |
-| fontObject |
-| OnEnter |
-| OnLeave |
+| Arg                  | Value   | Description |
+| -------------------- | ------- | ----------- |
+| text                 |
+| value                |
+| func                 |
+| checked              |
+| isNotRadio           |
+| notCheckable         |
+| isTitle              |
+| disabled             |
+| hasArrow             |
+| keepShownOnClick     |
+| arg1                 |
+| arg2                 |
+| icon                 |
+| iconInfo             |
+| indent               |
+| remove               |
+| order                |
+| r                    |
+| g                    |
+| b                    |
+| swatchFunc           |
+| hasOpacity           |
+| opacity              |
+| opacityFunc          |
+| cancelFunc           |
+| justifyH             |
+| fontObject           |
+| OnEnter              |
+| OnLeave              |
 | tooltipWhileDisabled |
-| OnTooltipShow |
-| list |
+| OnTooltipShow        |
+| list                 |
 
 
 
