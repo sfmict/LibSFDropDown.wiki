@@ -57,7 +57,7 @@ Sets value for the button.
 | ----------- | -------- | --------------------------------------------------------------- |
 | value       | optional | the value that will be compared with the value on the menu item |
 | level       | number   | menu level                                                      |
-| anchorFrame | frame    | anchor frame for menu                                           |
+| anchorFrame | frame    | anchor frame for the menu                                           |
 <br>
 <br>
 
@@ -132,15 +132,23 @@ Sets a flag for a `frame` or `self` that disables closing the menu when you clic
 ```lua
 button:ddHideWhenButtonHidden([frame])
 ```
+Hooks the `OnHide` event from the `frame` or `self` to close the menu.
+| Arg   | Type  | Description |
+| ----- | ----- | ----------- |
+| frame | frame | any frame   |
 <br>
 <br>
 
 ```lua
 button:ddToggle(level, value, anchorFrame[, xOffset[, yOffset]])
 ```
-| Arg   | Type   | Description |
-| ----- | ------ | ----------- |
-| level | number | menu level  |
+| Arg         | Type     | Description                                                  |
+| ----------- | -------- | ------------------------------------------------------------ |
+| level       | number   | menu level                                                   |
+| value       | optional | the value that will be passed to the function `initFunction` |
+| anchorFrame | frame    | anchor frame for the menu                                    |
+| xOffset     | number   | x-offset from `anchorFrame`                                  |
+| yOffset     | number   | y-offset form `anchorFrame`                                  |
 <br>
 <br>
 
