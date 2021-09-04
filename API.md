@@ -9,26 +9,45 @@ Make sure that you include [LibStub](http://www.wowwiki.com/LibStub) as well, an
 ```lua
 local lsfdd = LibStub("LibSFDropDown-1.1")
 ```
+<br>
 
 ## The library methods
 
 ```lua
 local button = lsfdd:CreateButton([parent[, width]])
 ```
+Creates a button with DropDownButtonMixin applied
 | Arg    | Type   | Description              |
 | ------ | ------ | ------------------------ |
 | parent | frame  | the parent of the button |
 | width  | number | the width of the button  |
+<br>
+<br>
 
 ```lua
 local button = lsfdd:CreateStretchButton([parent[, width[, height[, wrap]]]])
 ```
+Creates a stretch button with DropDownButtonMixin applied
 | Arg    | Type    | Description              |
 | ------ | ------- | ------------------------ |
 | parent | frame   | the parent of the button |
 | width  | number  | the width of the button  |
 | height | number  | the height of the button |
 | wrap   | boolean | 'true' to wrap text      |
+<br>
+<br>
 
+```lua
+lsfdd:SetMixin(frame)
+```
+Applies DropDownButtonMixin to the frame and returns the same frame
+| Arg   | Type         | Description                                              |
+| ----- | ------------ | -------------------------------------------------------- |
+| frame | frame, table | the frame to whitch DropDownButtonMixin will be applied  |
+<br>
 
+## DropDownButtonMixin methods
 
+```lua
+button:ddSetSelectedValue(value, level, anchorFrame)
+```
