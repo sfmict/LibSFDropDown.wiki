@@ -16,3 +16,8 @@ lsfdd:SetMixin(frame)
 -- or Create a table and set an API for it
 local menu = lsfdd:SetMixin({})
 ```
+
+### API
+
+* [The library methods](https://github.com/sfmict/LibSFDropDown/wiki/API#the-library-methods)
+* [The button methods](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods)
