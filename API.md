@@ -52,10 +52,12 @@ Applies DropDownButtonMixin to the frame and returns the same frame.
 button:ddSetSelectedValue(value, [level[, anchorFrame]])
 ```
 Only for the button that was created by `lsfdd:CreateButton()`.
-| Arg         | Type   | Description           |
-| ----------- | ------ | --------------------- |
-| level       | number | menu level            |
-| anchorFrame | frame  | anchor frame for menu |
+Sets value for the button.
+| Arg         | Type     | Description                                                     |
+| ----------- | -------- | --------------------------------------------------------------- |
+| value       | optional | the value that will be compared with the value on the menu item |
+| level       | number   | menu level                                                      |
+| anchorFrame | frame    | anchor frame for menu                                           |
 <br>
 <br>
 
