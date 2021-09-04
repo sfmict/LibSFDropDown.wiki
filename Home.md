@@ -1,0 +1,16 @@
+## LibSFDropDown - it is a library for dropdown menus.
+
+### Usage
+
+```lua
+local lsfdd = LibStub("LibSFDropDown-1.1")
+-- Create a DropDown Button
+local button = lsfdd:CreateButton(parent, width)
+-- or Create a Stretch DropDown Button
+local button = lsfdd:CreateStretchButton(parent, width, height, wrap)
+-- or Create a frame and set an API for it
+local frame = CreateFrame("FRAME")
+lsfdd:SetMixin(frame)
+-- or Create a table and set an API for it
+local menu = lsfdd:SetMixin({})
+```
