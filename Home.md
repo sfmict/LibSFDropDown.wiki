@@ -1,5 +1,5 @@
 ## LibSFDropDown
-it is a library for dropdown menus.
+It is a small WoW addon library for dropdown menus.
 
 ### Usage
 
