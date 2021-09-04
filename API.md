@@ -51,7 +51,7 @@ Applies DropDownButtonMixin to the frame and returns the same frame.
 ```lua
 button:ddSetSelectedValue(value, [level[, anchorFrame]])
 ```
-Only for the button that was created by `lsfdd:CreateButton()`.
+Only for the button that was created by `lsfdd:CreateButton()`.  
 Sets value for the button.
 | Arg         | Type     | Description                                                     |
 | ----------- | -------- | --------------------------------------------------------------- |
@@ -64,7 +64,8 @@ Sets value for the button.
 ```lua
 button:ddSetSelectedText(text[, icon[, iconInfo]])
 ```
-Only for the button that was created by `lsfdd:CreateButton()`.
+Only for the button that was created by `lsfdd:CreateButton()`.  
+Sets the text and icon for the button.
 | Arg      | Type            | Description            |
 | -------- | --------------- | ---------------------- |
 | level    | string          | menu level             |
@@ -87,16 +88,23 @@ Sets to automatically set the text for the button from the selected menu item (D
 ```lua
 button:ddInitialize([level[, value]], initFunction)
 ```
-Only for the button that was created by `lsfdd:CreateButton()`.
-| Arg   | Type   | Description |
-| ----- | ------ | ----------- |
-| level | number | menu level  |
+Only for the button that was created by `lsfdd:CreateButton()`.  
+Sets the initialization function and initializes to set the button text.
+| Arg          | Type     | Description                                                  |
+| ------------ | -------- | ------------------------------------------------------------ |
+| level        | number   | menu level                                                   |
+| value        | optional | the value that will be passed to the function `initFunction` |
+| initFunction | function | a function that adds buttons to the menu `function(self, level, value)`<br>`self` - button frame<br>`level` - menu level<br>`value` - the value that was passed to `ddInitialize` |
 <br>
 <br>
 
 ```lua
 button:ddSetInitFunc(initFunction)
 ```
+Sets the initialization function.
+| Arg          | Type     | Description |
+| ------------ | -------- | ----------- |
+| initFunction | function | a function that adds buttons to the menu `function(self, level, value)`<br>`self` - button frame<br>`level` - menu level<br>`value` - the value that was passed to `ddInitialize` |
 <br>
 <br>
 
