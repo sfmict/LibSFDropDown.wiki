@@ -1,4 +1,5 @@
-## LibSFDropDown - it is a library for dropdown menus.
+## LibSFDropDown
+it is a library for dropdown menus.
 
 ### Usage
 
