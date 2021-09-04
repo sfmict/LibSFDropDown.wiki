@@ -81,7 +81,7 @@ Only for the button that was created by `lsfdd:CreateButton()`.
 Sets to automatically set the text for the button from the selected menu item (Default: `true`).
 | Arg     | Type    | Description                          |
 | ------- | ------- | ------------------------------------ |
-| enabled | boolean | "true" to automatically set the text |
+| enabled | boolean | 'true' to automatically set the text |
 <br>
 <br>
 
@@ -111,12 +111,21 @@ Sets the initialization function.
 ```lua
 button:ddSetDisplayMode(displayMode)
 ```
+Sets the style for the menu.
+| Arg         | Type   | Description                                                        |
+| ----------- | ------ | ------------------------------------------------------------------ |
+| displayMode | string | `nil`, `"menu"` or `"customStyle"` for sets the stlyle of the menu |
 <br>
 <br>
 
 ```lua
 button:ddSetNoGlobalMouseEvent(enabled[, frame])
 ```
+Sets a flag for a `frame` or `self` that disables closing the menu when you click on it.
+| Arg     | Type    | Description                        |
+| ------- | ------- | ---------------------------------- |
+| enabled | boolean | 'true' to disable closing the menu |
+| frame   | frame   | any frame                          |
 <br>
 <br>
 
