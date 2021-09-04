@@ -21,3 +21,5 @@ local menu = lsfdd:SetMixin({})
 
 * [The library methods](https://github.com/sfmict/LibSFDropDown/wiki/API#the-library-methods)
 * [The button methods](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods)
+* [Icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)
+* [Icon table](https://github.com/sfmict/LibSFDropDown/wiki/API#info-table)
