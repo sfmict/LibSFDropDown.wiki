@@ -221,40 +221,41 @@ Adds a button to the menu.
 ## Info table
 
 It's a table with arguments:
-| Arg                  | Value                                 | Description    |
-| -------------------- | ------------------------------------- | -------------- |
-| text                 | [string, function(self)]              | the text of the button or function that returns the text |
-| value                | [optional]                            | the value that is set to button.value |
-| func                 | [function(self, arg1, arg2, checked)] | the function that is called when you click the button |
-| checked              | [nil, true, function(self)]           | check the button if true or function returns true |
-| isNotRadio           | [nil, true]                           | check the button uses radial image if false check box image if true |
-| notCheckable         | [nil, true]                           | shrink the size of the buttons and don't display a check box |
-| isTitle              | [nil, true]                           | if it's a title the button is disabled and the font color is set to yellow |
-| disabled             | [nil, true]                           | disable the button and show an invisible button that still traps the mouseover event so menu doesn't time out |
-| hasArrow             | [nil, true]                           | show the expand arrow for multilevel menus |
-| keepShownOnClick     | [nil, true]                           | don't hide the dropdownlist after a button is clicked |
-| arg1                 | [optional]                            | this is the first argument used by info.func |
-| arg2                 | [optional]                            | this is the second argument used by info.func |
-| icon                 | [texture]                             | an icon for the button |
-| iconInfo             | [table]                               | icon info table |
-| indent               |
-| remove               |
-| order                |
-| r                    |
-| g                    |
-| b                    |
-| swatchFunc           |
-| hasOpacity           |
-| opacity              |
-| opacityFunc          |
-| cancelFunc           |
-| justifyH             |
-| fontObject           |
-| OnEnter              |
-| OnLeave              |
-| tooltipWhileDisabled |
-| OnTooltipShow        |
-| list                 |
+| Arg                  | Value                                      | Description    |
+| -------------------- | ------------------------------------------ | -------------- |
+| text                 | [string, function(self)]                   | the text of the button or function that returns the text |
+| value                | [optional]                                 | the value that is set to button.value |
+| func                 | [function(self, arg1, arg2, checked)]      | the function that is called when you click the button |
+| checked              | [nil, true, function(self)]                | check the button if true or function returns true |
+| isNotRadio           | [nil, true]                                | check the button uses radial image if false check box image if true |
+| notCheckable         | [nil, true]                                | shrink the size of the buttons and don't display a check box |
+| isTitle              | [nil, true]                                | if it's a title the button is disabled and the font color is set to yellow |
+| disabled             | [nil, true]                                | disable the button and show an invisible button that still traps the mouseover event so menu doesn't time out |
+| hasArrow             | [nil, true]                                | show the expand arrow for multilevel menus |
+| keepShownOnClick     | [nil, true]                                | don't hide the dropdownlist after a button is clicked |
+| arg1                 | [optional]                                 | this is the first argument used by info.func |
+| arg2                 | [optional]                                 | this is the second argument used by info.func |
+| icon                 | [texture]                                  | an icon for the button |
+| iconInfo             | [table]                                    | icon info table |
+| indent               | [number]                                   | number of pixels to pad the button on the left side |
+| remove               | [function(self)]                           | the function that is called when you click the remove button |
+| order                | [function(self, delta)]                    | the function that is called when you click the up or down arrow button |
+| hasColorSwatch       | [nil, true]                                | show color swatch or not, for color selection |
+| r                    | [0.0 - 1.0]                                | red color value of the color swatch |
+| g                    | [0.0 - 1.0]                                | green color value of the color swatch |
+| b                    | [0.0 - 1.0]                                | blue color value of the color swatch |
+| swatchFunc           | [function]                                 | function called by the color picker on color change |
+| hasOpacity           | [nil, ture]                                | show the opacity slider on the colorpicker frame |
+| opacity              | [0.0 - 1.0]                                | percentatge of the opacity, 1.0 is fully shown, 0 is transparent |
+| opacityFunc          | [function]                                 | function called by the opacity slider when you change its value |
+| cancelFunc           | [function(previousValues)]                 | function called by the colorpicker when you click the cancel button (it takes the previous values as its argument) |
+| justifyH             | [nil, "CENTER", "RIGHT"]                   | justify button text |
+| fontObject           | [font]                                     | the font object replacement for Normal and Highlight |
+| OnEnter              | [function(self, arg1, arg2)]               | handler OnEnter |
+| OnLeave              | [function(self, arg1, arg2)]               | handler OnLeave |
+| tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
+| OnTooltipShow        | [function(self, tooltipFrame, arg1, arg2)] | handler tooltip show |
+| list                 | [table]                                    | the table of info buttons, if there are more than 20 buttons, a scroll frame is added |
 
 
 
