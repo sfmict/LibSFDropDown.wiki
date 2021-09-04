@@ -27,7 +27,7 @@ Creates a button with [DropDownButtonMixin](https://github.com/sfmict/LibSFDropD
 ```lua
 local button = lsfdd:CreateStretchButton([parent[, width[, height[, wrap]]]])
 ```
-Creates a stretch button with DropDownButtonMixin applied.
+Creates a stretch button with [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) applied.
 | Arg    | Type    | Description              |
 | ------ | ------- | ------------------------ |
 | parent | frame   | the parent of the button |
@@ -40,10 +40,10 @@ Creates a stretch button with DropDownButtonMixin applied.
 ```lua
 lsfdd:SetMixin(frame)
 ```
-Applies DropDownButtonMixin to the frame and returns the same frame.
+Applies [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) to the frame and returns the same frame.
 | Arg   | Type         | Description                                              |
 | ----- | ------------ | -------------------------------------------------------- |
-| frame | frame, table | the frame to which DropDownButtonMixin will be applied   |
+| frame | frame, table | the frame to which [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) will be applied   |
 <br>
 
 ## DropDownButtonMixin methods
@@ -70,7 +70,7 @@ Sets the text and icon for the button.
 | -------- | --------------- | ---------------------- |
 | level    | string          | menu level             |
 | icon     | string, number  | path to icon or iconID |
-| iconInfo | table           | icon info table        |
+| iconInfo | table           | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)        |
 <br>
 <br>
 
@@ -200,7 +200,7 @@ button:ddAddButton(info[, level])
 Adds a button to the menu.
 | Arg   | Type   | Description |
 | ----- | ------ | ----------- |
-| info  | table  | info table  |
+| info  | table  | [info table](https://github.com/sfmict/LibSFDropDown/wiki/API#info-table)  |
 | level | number | menu level  |
 <br>
 
@@ -235,7 +235,7 @@ It's a table with arguments:
 | arg1                 | [optional]                                 | this is the first argument used by info.func |
 | arg2                 | [optional]                                 | this is the second argument used by info.func |
 | icon                 | [texture]                                  | an icon for the button |
-| iconInfo             | [table]                                    | icon info table |
+| iconInfo             | [table]                                    | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table) |
 | indent               | [number]                                   | number of pixels to pad the button on the left side |
 | remove               | [function(self)]                           | the function that is called when you click the remove button |
 | order                | [function(self, delta)]                    | the function that is called when you click the up or down arrow button |
@@ -255,7 +255,3 @@ It's a table with arguments:
 | tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
 | OnTooltipShow        | [function(self, tooltipFrame, arg1, arg2)] | handler tooltip show |
 | list                 | [table]                                    | the table of info buttons, if there are more than 20 buttons, a scroll frame is added |
-
-
-
-
