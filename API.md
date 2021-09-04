@@ -16,7 +16,7 @@ local lsfdd = LibStub("LibSFDropDown-1.1")
 ```lua
 local button = lsfdd:CreateButton([parent[, width]])
 ```
-Creates a button with DropDownButtonMixin applied
+Creates a button with DropDownButtonMixin applied.
 | Arg    | Type   | Description              |
 | ------ | ------ | ------------------------ |
 | parent | frame  | the parent of the button |
@@ -27,7 +27,7 @@ Creates a button with DropDownButtonMixin applied
 ```lua
 local button = lsfdd:CreateStretchButton([parent[, width[, height[, wrap]]]])
 ```
-Creates a stretch button with DropDownButtonMixin applied
+Creates a stretch button with DropDownButtonMixin applied.
 | Arg    | Type    | Description              |
 | ------ | ------- | ------------------------ |
 | parent | frame   | the parent of the button |
@@ -40,10 +40,10 @@ Creates a stretch button with DropDownButtonMixin applied
 ```lua
 lsfdd:SetMixin(frame)
 ```
-Applies DropDownButtonMixin to the frame and returns the same frame
+Applies DropDownButtonMixin to the frame and returns the same frame.
 | Arg   | Type         | Description                                              |
 | ----- | ------------ | -------------------------------------------------------- |
-| frame | frame, table | the frame to whitch DropDownButtonMixin will be applied  |
+| frame | frame, table | the frame to which DropDownButtonMixin will be applied   |
 <br>
 
 ## DropDownButtonMixin methods
@@ -51,24 +51,44 @@ Applies DropDownButtonMixin to the frame and returns the same frame
 ```lua
 button:ddSetSelectedValue(value, [level[, anchorFrame]])
 ```
+Only for the button that was created by `lsfdd:CreateButton()`.
+| Arg         | Type   | Description           |
+| ----------- | ------ | --------------------- |
+| level       | number | menu level            |
+| anchorFrame | frame  | anchor frame for menu |
 <br>
 <br>
 
 ```lua
 button:ddSetSelectedText(text[, icon[, iconInfo]])
 ```
+Only for the button that was created by `lsfdd:CreateButton()`.
+| Arg      | Type            | Description            |
+| -------- | --------------- | ---------------------- |
+| level    | string          | menu level             |
+| icon     | string, number  | path to icon or iconID |
+| iconInfo | table           | icon info table        |
 <br>
 <br>
 
 ```lua
 button:ddSetAutoSetText(enabled)
 ```
+Only for the button that was created by `lsfdd:CreateButton()`.  
+Sets to automatically set the text for the button from the selected menu item (Default: `true`).
+| Arg     | Type    | Description                          |
+| ------- | ------- | ------------------------------------ |
+| enabled | boolean | "true" to automatically set the text |
 <br>
 <br>
 
 ```lua
 button:ddInitialize([level[, value]], initFunction)
 ```
+Only for the button that was created by `lsfdd:CreateButton()`.
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
 <br>
 <br>
 
@@ -99,33 +119,51 @@ button:ddHideWhenButtonHidden([frame])
 ```lua
 button:ddToggle(level, value, anchorFrame[, xOffset[, yOffset]])
 ```
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
 <br>
 <br>
 
 ```lua
 button:ddRefresh([level[, anchorFrame]])
 ```
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
 <br>
 <br>
 
 ```lua
 button:ddCloseMenus([level])
 ```
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
 <br>
 <br>
 
 ```lua
 button:ddAddSeparator([level])
 ```
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
 <br>
 <br>
 
 ```lua
 button:ddAddSpace([level])
 ```
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
 <br>
 <br>
 
 ```lua
 button:ddAddButton(info[, level])
 ```
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
