@@ -49,5 +49,83 @@ Applies DropDownButtonMixin to the frame and returns the same frame
 ## DropDownButtonMixin methods
 
 ```lua
-button:ddSetSelectedValue(value, level, anchorFrame)
+button:ddSetSelectedValue(value, [level[, anchorFrame]])
+```
+<br>
+<br>
+
+```lua
+button:ddSetSelectedText(text[, icon[, iconInfo]])
+```
+<br>
+<br>
+
+```lua
+button:ddSetAutoSetText(enabled)
+```
+<br>
+<br>
+
+```lua
+button:ddInitialize([level[, value]], initFunction)
+```
+<br>
+<br>
+
+```lua
+button:ddSetInitFunc(initFunction)
+```
+<br>
+<br>
+
+```lua
+button:ddSetDisplayMode(displayMode)
+```
+<br>
+<br>
+
+```lua
+button:ddSetNoGlobalMouseEvent(enabled[, frame])
+```
+<br>
+<br>
+
+```lua
+button:ddHideWhenButtonHidden([frame])
+```
+<br>
+<br>
+
+```lua
+button:ddToggle(level, value, anchorFrame[, xOffset[, yOffset]])
+```
+<br>
+<br>
+
+```lua
+button:ddRefresh([level[, anchorFrame]])
+```
+<br>
+<br>
+
+```lua
+button:ddCloseMenus([level])
+```
+<br>
+<br>
+
+```lua
+button:ddAddSeparator([level])
+```
+<br>
+<br>
+
+```lua
+button:ddAddSpace([level])
+```
+<br>
+<br>
+
+```lua
+button:ddAddButton(info[, level])
 ```
