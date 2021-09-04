@@ -197,6 +197,64 @@ Adds an empty line to the menu.
 ```lua
 button:ddAddButton(info[, level])
 ```
+Adds a button to the menu.
 | Arg   | Type   | Description |
 | ----- | ------ | ----------- |
+| info  | table  | info table  |
 | level | number | menu level  |
+<br>
+
+##  Icon info table
+
+```lua
+{
+    tCoordLeft = 0,  --  left for SetTexCoord func
+    tCoordRight = 1,  --  right for SetTexCoord func
+    tCoordTop = 0, -- top for SetTexCoord func
+    tCoordBottom = 1,  --  bottom for SetTexCoord func
+    tSizeX = 16,  --  icon width
+    tSizeY = 16,  --  icon height
+}
+```
+<br>
+
+## Info table
+
+It's a table with arguments:
+| Arg   | Value   | Description |
+| text |
+| value |
+| func |
+| checked |
+| isNotRadio |
+| notCheckable |
+| isTitle |
+| disabled |
+| hasArrow |
+| keepShownOnClick |
+| arg1 |
+| arg2 |
+| icon |
+| iconInfo |
+| indent |
+| remove |
+| order |
+| r |
+| g |
+| b |
+| swatchFunc |
+| hasOpacity |
+| opacity |
+| opacityFunc |
+| cancelFunc |
+| justifyH |
+| fontObject |
+| OnEnter |
+| OnLeave |
+| tooltipWhileDisabled |
+| OnTooltipShow |
+| list |
+
+
+
+
