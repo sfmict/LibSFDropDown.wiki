@@ -142,6 +142,7 @@ Hooks the `OnHide` event from the `frame` or `self` to close the menu.
 ```lua
 button:ddToggle(level, value, anchorFrame[, xOffset[, yOffset]])
 ```
+Openes / closes the menu.
 | Arg         | Type     | Description                                                  |
 | ----------- | -------- | ------------------------------------------------------------ |
 | level       | number   | menu level                                                   |
@@ -155,15 +156,18 @@ button:ddToggle(level, value, anchorFrame[, xOffset[, yOffset]])
 ```lua
 button:ddRefresh([level[, anchorFrame]])
 ```
-| Arg   | Type   | Description |
-| ----- | ------ | ----------- |
-| level | number | menu level  |
+Refreshes the menu items.
+| Arg         | Type   | Description               |
+| ----------- | ------ | ------------------------- |
+| level       | number | menu level                |
+| anchorFrame | frame  | anchor frame for the menu |
 <br>
 <br>
 
 ```lua
 button:ddCloseMenus([level])
 ```
+Closes the menu.
 | Arg   | Type   | Description |
 | ----- | ------ | ----------- |
 | level | number | menu level  |
@@ -173,6 +177,7 @@ button:ddCloseMenus([level])
 ```lua
 button:ddAddSeparator([level])
 ```
+Adds a separator to the menu.
 | Arg   | Type   | Description |
 | ----- | ------ | ----------- |
 | level | number | menu level  |
@@ -182,6 +187,7 @@ button:ddAddSeparator([level])
 ```lua
 button:ddAddSpace([level])
 ```
+Adds an empty line to the menu.
 | Arg   | Type   | Description |
 | ----- | ------ | ----------- |
 | level | number | menu level  |
