@@ -120,3 +120,30 @@ button:ddSetInitFunc(function(self, level, value)
   end
 end)
 ```
+
+## Using info.list
+
+```lua
+local lsfdd = LibStub("LibSFDropDown-1.1")
+local button = lsfdd:CreateButton(parentFrame)
+button:SetPoint("TOPLEFT")
+button:ddSetSelectedValue(1)
+
+local function selectFunction(menuButton)
+  button:ddSetSelectedValue(menuButton.value)
+  -- some code
+end
+
+button:ddInitialize(function(self, level)
+  local info = {}
+  info.list = {}
+
+  for i = 1, 30 do
+    local subInfo = {}
+    subInfo.text = "Text"..i
+    subInfo.value = i
+    subInfo.func = selectFunction
+    tinsert(info.list, subInfo)
+  end
+  self:ddAddButton(info, level)
+end)
