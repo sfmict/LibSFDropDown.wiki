@@ -1,4 +1,4 @@
-## Create default menu
+## Create the default menu
 ```lua
 local lsfdd = LibStub("LibSFDropDown-1.1")
 local button = lsfdd:CreateButton(parentFrame)
@@ -17,6 +17,105 @@ button:ddInitialize(function(self, level)
     info.text = "Text"..i
     info.value = i
     info.func = selectFunction
+    self:ddAddButton(info, level)
+  end
+end)
+```
+
+## Create the stretch menu
+```lua
+local lsfdd = LibStub("LibSFDropDown-1.1")
+local button = lsfdd:CreateStretchButton(parentFrame, 120, 22)
+button:SetText("Some text")
+button:SetPoint("TOPLEFT")
+
+local function selectFunction(menuButton, arg1, arg2, checked)
+  print(menuButton.value, arg1, arg2, checked)
+  -- some code
+end
+
+button:ddSetInitFunc(function(self, level)
+  local info = {}
+  info.notCheckable = true
+  info.isTitle = true
+  info.justifyH = "CENTER"
+
+  info.text = "TITLE"
+  self:ddAddButton(info, level)
+
+  self:ddAddSeparator(level)
+  self:ddAddSpace(level)
+
+  info.justifyH = nil
+  info.notCheckable = nil
+  info.isTitle = nil
+  info.isNotRadio = true
+  info.keepShownOnClick = true
+
+  for i = 1, 10 do
+    info.text = "Text"..i
+    info.value = "value"..i
+    info.arg1 = "arg1"..i
+    info.arg2 = "arg2"..i
+    info.checked = i % 2 == 0
+    info.func = selectFunction
+    self:ddAddButton(info, level)
+  end
+end)
+```
+
+## Create the stretch menu on a custom button
+
+```lua
+local lsfdd = LibStub("LibSFDropDown-1.1")
+local button = CreateFrame("BUTTON", nil, parentFrame, "UIMenuButtonStretchTemplate")
+button:SetSize(120, 22)
+button:SetText("Some text")
+button:SetPoint("TOPLEFT")
+lsfdd:SetMixin(button)
+button:ddSetDisplayMode("menu")
+button:ddHideWhenButtonHidden()
+button:ddSetNoGlobalMouseEvent(true)
+
+local list = {}
+for i = 1, 5 do
+	local t = {
+		name = "text"..i,
+		list = {},
+	}
+	for j = 1, 10 do
+		tinsert(t.list, {
+			name = "name "..i.." "..j,
+			value = j,
+		})
+	end
+	tinsert(list, t)
+end
+
+button:SetScript("OnClick", function(self)
+	PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+	self:ddToggle(1, list, self, 102, 17)
+end)
+
+local function selectFunction(menuButton)
+  print(menuButton.value)
+  -- some code
+end
+
+button:ddSetInitFunc(function(self, level, value)
+  local info = {}
+  info.notCheckable = true
+
+  for _, v in ipairs(value) do
+    info.text = v.name
+    if v.list then
+      info.keepShownOnClick = true
+      info.hasArrow = true
+      info.value = v.list
+    else
+    	info.value = v.value
+    	info.func = selectFunction
+    end
     self:ddAddButton(info, level)
   end
 end)
