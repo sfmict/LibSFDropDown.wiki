@@ -79,22 +79,22 @@ button:ddSetNoGlobalMouseEvent(true)
 
 local list = {}
 for i = 1, 5 do
-	local t = {
-		name = "text"..i,
-		list = {},
-	}
-	for j = 1, 10 do
-		tinsert(t.list, {
-			name = "name "..i.." "..j,
-			value = j,
-		})
-	end
-	tinsert(list, t)
+  local t = {
+    name = "text"..i,
+    list = {},
+  }
+  for j = 1, 10 do
+    tinsert(t.list, {
+      name = "name "..i.." "..j,
+      value = j,
+    })
+  end
+  tinsert(list, t)
 end
 
 button:SetScript("OnClick", function(self)
-	PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
-	self:ddToggle(1, list, self, 102, 17)
+  PlaySound(SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON)
+  self:ddToggle(1, list, self, 102, 17)
 end)
 
 local function selectFunction(menuButton)
