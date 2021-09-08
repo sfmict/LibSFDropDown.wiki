@@ -94,7 +94,7 @@ Sets the initialization function and initializes to set the button text.
 | ------------ | -------- | ------------------------------------------------------------ |
 | level        | number   | menu level                                                   |
 | value        | optional | the value that will be passed to the function `initFunction` |
-| initFunction | function | a function that adds buttons to the menu `function(self, level, value)`<br>`self` - button frame<br>`level` - menu level<br>`value` - the value that was passed to `ddInitialize` |
+| initFunction | function | a function that adds buttons to the menu `function(self, level, value)`<br>`self` - button frame<br>`level` - menu level<br>`value` - the value that was passed to `ddInitialize` or `ddToggle` |
 <br>
 <br>
 
@@ -104,7 +104,7 @@ button:ddSetInitFunc(initFunction)
 Sets the initialization function.
 | Arg          | Type     | Description |
 | ------------ | -------- | ----------- |
-| initFunction | function | a function that adds buttons to the menu `function(self, level, value)`<br>`self` - button frame<br>`level` - menu level<br>`value` - the value that was passed to `ddInitialize` |
+| initFunction | function | a function that adds buttons to the menu `function(self, level, value)`<br>`self` - button frame<br>`level` - menu level<br>`value` - the value that was passed to `ddToggle` |
 <br>
 <br>
 
