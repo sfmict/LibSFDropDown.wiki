@@ -229,7 +229,7 @@ It's a table with arguments:
 | isNotRadio           | [nil, true]                                | check the button uses radial image if false check box image if true |
 | notCheckable         | [nil, true]                                | shrink the size of the buttons and don't display a check box |
 | isTitle              | [nil, true]                                | if it's a title the button is disabled and the font color is set to yellow |
-| disabled             | [nil, true]                                | disable the button and show an invisible button that still traps the mouseover event so menu doesn't time out |
+| disabled             | [nil, true, function(self)]                | disable the button and show an invisible button that still traps the mouseover event so menu doesn't time out |
 | hasArrow             | [nil, true]                                | show the expand arrow for multilevel menus |
 | keepShownOnClick     | [nil, true]                                | don't hide the dropdownlist after a button is clicked |
 | arg1                 | [optional]                                 | this is the first argument used by info.func |
