@@ -254,4 +254,7 @@ It's a table with arguments:
 | OnLeave              | [function(self, arg1, arg2)]               | handler OnLeave |
 | tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
 | OnTooltipShow        | [function(self, tooltipFrame, arg1, arg2)] | handler tooltip show |
+| customFrame          | [frame]                                    | Allows this button to be a completely custom frame |
+| fixedWidth           | [nil, true]                                | If nil then custom frame is stretched |
+| OnLoad               | [function(customFrame)]                    | Function called when the custom frame is attached |
 | list                 | [table]                                    | the table of info buttons, if there are more than 20 buttons, a scroll frame is added |
