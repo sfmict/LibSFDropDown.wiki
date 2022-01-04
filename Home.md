@@ -5,7 +5,7 @@ It is a small WoW addon library for dropdown menus.
 ### Usage
 
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.2")
+local lsfdd = LibStub("LibSFDropDown-1.3")
 -- Create a DropDown Button
 local button = lsfdd:CreateButton(parent, width)
 -- or Create a Stretch DropDown Button
