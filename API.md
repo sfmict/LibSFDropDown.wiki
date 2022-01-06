@@ -257,4 +257,5 @@ It's a table with arguments:
 | customFrame          | [frame]                                    | Allows this button to be a completely custom frame |
 | fixedWidth           | [nil, true]                                | If nil then custom frame is stretched |
 | OnLoad               | [function(customFrame)]                    | Function called when the custom frame is attached |
+| hideSearch           | [nil, true]                                | Remove SearchBox if info.list displays as scroll menu |
 | list                 | [table]                                    | the table of info buttons, if there are more than 20 buttons, a scroll frame is added |
