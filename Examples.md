@@ -1,6 +1,6 @@
 ## Create the default menu
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.3")
+local lsfdd = LibStub("LibSFDropDown-1.4")
 local button = lsfdd:CreateButton(parentFrame)
 button:SetPoint("TOPLEFT")
 button:ddSetSelectedValue(1)
@@ -24,7 +24,7 @@ end)
 
 ## Create the stretch menu
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.3")
+local lsfdd = LibStub("LibSFDropDown-1.4")
 local button = lsfdd:CreateStretchButton(parentFrame, 120, 22)
 button:SetText("Some text")
 button:SetPoint("TOPLEFT")
@@ -67,7 +67,7 @@ end)
 ## Create the stretch menu on a custom button
 
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.3")
+local lsfdd = LibStub("LibSFDropDown-1.4")
 local button = CreateFrame("BUTTON", nil, parentFrame, "UIMenuButtonStretchTemplate")
 button:SetSize(120, 22)
 button:SetText("Some text")
@@ -124,7 +124,7 @@ end)
 ## Using info.list
 
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.3")
+local lsfdd = LibStub("LibSFDropDown-1.4")
 local button = lsfdd:CreateButton(parentFrame)
 button:SetPoint("TOPLEFT")
 button:ddSetSelectedValue(1)
