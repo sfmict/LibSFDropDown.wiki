@@ -227,7 +227,7 @@ Adds a button to the menu.
 <br>
 
 ```lua
-button:ddEasyMenu(menuList, anchorFrame[, xOffset, yOffset[, displayMode])
+button:ddEasyMenu(menuList, anchorFrame[, xOffset, yOffset[, displayMode]])
 ```
 Sets and opens the menu from the menuList table.
 | Arg         | Type              | Description                                                    |
