@@ -7,7 +7,7 @@ Make sure that you include [LibStub](https://wowpedia.fandom.com/wiki/LibStub) a
 ## Pulling the library into your addon
 
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.3")
+local lsfdd = LibStub("LibSFDropDown-1.4")
 ```
 <br>
 
