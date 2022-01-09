@@ -53,11 +53,11 @@ button:ddSetSelectedValue(value, [level[, anchorFrame]])
 ```
 Only for the button that was created by `lsfdd:CreateButton()`.  
 Sets value for the button.
-| Arg         | Type     | Description                                                     |
-| ----------- | -------- | --------------------------------------------------------------- |
-| value       | optional | the value that will be compared with the value on the menu item |
-| level       | number   | menu level                                                      |
-| anchorFrame | frame    | anchor frame for the menu                                           |
+| Arg         | Type              | Description                                                     |
+| ----------- | ----------------- | --------------------------------------------------------------- |
+| value       | optional          | the value that will be compared with the value on the menu item |
+| level       | number            | menu level                                                      |
+| anchorFrame | frame or "cursor" | anchor frame for the menu                                       |
 <br>
 <br>
 
@@ -140,16 +140,37 @@ Hooks the `OnHide` event from the `frame` or `self` to close the menu.
 <br>
 
 ```lua
-button:ddToggle(level, value, anchorFrame[, xOffset[, yOffset]])
+button:ddSetMaxHeight(height)
+```
+Sets the maximum height of the menu if the menu is higher then scrolling is added.
+| Arg    | Type   | Description         |
+| ------ | ------ | ------------------- |
+| height | number | maximum menu height |
+<br>
+<br>
+
+
+```lua
+button:ddSetValue(value)
+```
+Sets the `value` that will be passed to the `initFunction` function if the `value` passed in `ddToggle` is nill.
+| Arg    | Type   | Description         |
+| ------ | ------ | ------------------- |
+| height | number | maximum menu height |
+<br>
+<br>
+
+```lua
+button:ddToggle(level, value, anchorFrame[, xOffset, yOffset])
 ```
 Openes / closes the menu.
-| Arg         | Type     | Description                                                  |
-| ----------- | -------- | ------------------------------------------------------------ |
-| level       | number   | menu level                                                   |
-| value       | optional | the value that will be passed to the function `initFunction` |
-| anchorFrame | frame    | anchor frame for the menu                                    |
-| xOffset     | number   | x-offset from `anchorFrame`                                  |
-| yOffset     | number   | y-offset form `anchorFrame`                                  |
+| Arg         | Type              | Description                                                  |
+| ----------- | ----------------- | ------------------------------------------------------------ |
+| level       | number            | menu level                                                   |
+| value       | optional          | the value that will be passed to the function `initFunction` |
+| anchorFrame | frame or "cursor" | anchor frame for the menu                                    |
+| xOffset     | number            | x-offset from `anchorFrame`                                  |
+| yOffset     | number            | y-offset form `anchorFrame`                                  |
 <br>
 <br>
 
@@ -157,10 +178,10 @@ Openes / closes the menu.
 button:ddRefresh([level[, anchorFrame]])
 ```
 Refreshes the menu items.
-| Arg         | Type   | Description               |
-| ----------- | ------ | ------------------------- |
-| level       | number | menu level                |
-| anchorFrame | frame  | anchor frame for the menu |
+| Arg         | Type              | Description               |
+| ----------- | ----------------- | ------------------------- |
+| level       | number            | menu level                |
+| anchorFrame | frame or "cursor" | anchor frame for the menu |
 <br>
 <br>
 
@@ -202,6 +223,20 @@ Adds a button to the menu.
 | ----- | ------ | ----------- |
 | info  | table  | [info table](https://github.com/sfmict/LibSFDropDown/wiki/API#info-table)  |
 | level | number | menu level  |
+<br>
+<br>
+
+```lua
+button:ddEasyMenu(menuList, anchorFrame[, xOffset, yOffset[, displayMode])
+```
+Sets and opens the menu from the menuList table.
+| Arg         | Type              | Description                                                    |
+| ----------- | ----------------- | -------------------------------------------------------------- |
+| menuList    | table             | menuList table                                                 |
+| anchorFrame | frame or "cursor" | anchor frame for the menu                                      |
+| xOffset     | number            | x-offset from `anchorFrame`                                    |
+| yOffset     | number            | y-offset from `anchorFrame`                                    |
+| displayMode | string            | `nil`, `menu` or `customStyle` for sets the stlyle of the menu |
 <br>
 
 ##  Icon info table
