@@ -176,7 +176,7 @@ menuList[11] = {
     {
       notCheckable = true,
       text = "wow",
-      func = function() print("wow") end
+      func = function() print("wow") end,
     },
   },
 }
