@@ -154,9 +154,9 @@ Sets the maximum height of the menu if the menu is higher then scrolling is adde
 button:ddSetValue(value)
 ```
 Sets the `value` that will be passed to the `initFunction` function if the `value` passed in `ddToggle` is nill.
-| Arg    | Type   | Description         |
-| ------ | ------ | ------------------- |
-| height | number | maximum menu height |
+| Arg    | Type | Description         |
+| ------ | ---- | ------------------- |
+| height | any  | any value           |
 <br>
 <br>
 
