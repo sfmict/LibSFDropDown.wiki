@@ -7,7 +7,7 @@ Make sure that you include [LibStub](https://wowpedia.fandom.com/wiki/LibStub) a
 ## Pulling the library into your addon
 
 ```lua
-local lsfdd = LibStub("LibSFDropDown-1.4")
+local lsfdd = LibStub("LibSFDropDown-1.5")
 ```
 <br>
 
@@ -62,15 +62,25 @@ Sets value for the button.
 <br>
 
 ```lua
-button:ddSetSelectedText(text[, icon[, iconInfo]])
+button:ddGetSelectedValue()
+```
+Returns the value of the button.
+<br>
+<br>
+
+```lua
+button:ddSetSelectedText(text[, icon[, iconInfo[, iconOnly[, fontObject[, font]]]]])
 ```
 Only for the button that was created by `lsfdd:CreateButton()`.  
 Sets the text and icon for the button.
-| Arg      | Type            | Description            |
-| -------- | --------------- | ---------------------- |
-| level    | string          | menu level             |
-| icon     | string, number  | path to icon or iconID |
-| iconInfo | table           | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)        |
+| Arg        | Type            | Description                     |
+| ---------- | --------------- | ------------------------------- |
+| text       | string          | text that's set to the button   |
+| icon       | string, number  | path to icon or iconID          |
+| iconInfo   | table           | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table) |
+| iconOnly   | boolean         | stretches the texture to the width of the button |
+| fontObject | fontObject      | the font object for button text |
+| font       | font            | the font for button text        |    
 <br>
 <br>
 
@@ -81,7 +91,7 @@ Only for the button that was created by `lsfdd:CreateButton()`.
 Sets to automatically set the text for the button from the selected menu item (Default: `true`).
 | Arg     | Type    | Description                          |
 | ------- | ------- | ------------------------------------ |
-| enabled | boolean | 'true' to automatically set the text |
+| enabled | boolean | `true` to automatically set the text |
 <br>
 <br>
 
@@ -149,6 +159,32 @@ Sets the maximum height of the menu if the menu is higher then scrolling is adde
 <br>
 <br>
 
+```lua
+button:ddSetMinMenuWidth(width)
+```
+Sets the minimum width of the menu.
+| Arg   | Type   | Description         |
+| ----- | ------ | ------------------- |
+| width | number | minimum menu height |
+<br>
+<br>
+
+```lua
+button:ddSetOpenMenuUp(enabled)
+```
+Sets the menu opening direction.
+| Arg     | Type    | Description                 |
+| ------- | ------- | --------------------------- |
+| enabled | boolean | if `true` the menu opens up |
+<br>
+<br>
+
+```lua
+button:ddIsOpenMenuUp()
+```
+Return `true` if the menu opens up.
+<br>
+<br>
 
 ```lua
 button:ddSetValue(value)
@@ -182,6 +218,16 @@ Refreshes the menu items.
 | ----------- | ----------------- | ------------------------- |
 | level       | number            | menu level                |
 | anchorFrame | frame or "cursor" | anchor frame for the menu |
+<br>
+<br>
+
+```lua
+button:ddIsMenuShown([level])
+```
+Returns `true` if the menu is open for that button.
+| Arg         | Type              | Description               |
+| ----------- | ----------------- | ------------------------- |
+| level       | number            | menu level                |
 <br>
 <br>
 
@@ -257,23 +303,26 @@ It's a table with arguments:
 It's a table with arguments:
 | Arg                  | Value                                      | Description    |
 | -------------------- | ------------------------------------------ | -------------- |
-| text                 | [string, function(self)]                   | the text of the button or function that returns the text |
+| text                 | [string, function(self, arg1, arg2)]       | the text of the button or function that returns the text |
 | value                | [optional]                                 | the value that is set to button.value |
 | func                 | [function(self, arg1, arg2, checked)]      | the function that is called when you click the button |
-| checked              | [nil, true, function(self)]                | check the button if true or function returns true |
+| checked              | [nil, true, function(self, arg1, arg2)]    | check the button if true or function returns true |
 | isNotRadio           | [nil, true]                                | check the button uses radial image if false check box image if true |
 | notCheckable         | [nil, true]                                | shrink the size of the buttons and don't display a check box |
 | isTitle              | [nil, true]                                | if it's a title the button is disabled and the font color is set to yellow |
-| disabled             | [nil, true, function(self)]                | disable the button and show an invisible button that still traps the mouseover event so menu doesn't time out |
+| disabled             | [nil, true, function(self, arg1, arg2)]    | disable the button and show an invisible button that still traps the mouseover event so menu doesn't time out |
 | hasArrow             | [nil, true]                                | show the expand arrow for multilevel menus |
+| hasArrowUp           | [nil, true]                                | the same as `hasArrow` but opens the menu up |
 | keepShownOnClick     | [nil, true]                                | don't hide the dropdownlist after a button is clicked |
 | arg1                 | [optional]                                 | this is the first argument used by info.func |
 | arg2                 | [optional]                                 | this is the second argument used by info.func |
 | icon                 | [texture]                                  | an icon for the button |
+| iconOnly             | [nil, true]                                | stretches the texture to the width of the button |
 | iconInfo             | [table]                                    | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table) |
 | indent               | [number]                                   | number of pixels to pad the button on the left side |
-| remove               | [function(self)]                           | the function that is called when you click the remove button |
-| order                | [function(self, delta)]                    | the function that is called when you click the up or down arrow button |
+| remove               | [function(self, arg1, arg2)]               | the function that is called when you click the remove button |
+| removeDoNotHide      | [nil, true]                                | don't hide menu when clicking remove button |
+| order                | [function(self, delta, arg1, arg2)]        | the function that is called when you click the up or down arrow button |
 | hasColorSwatch       | [nil, true]                                | show color swatch or not, for color selection |
 | r                    | [0.0 - 1.0]                                | red color value of the color swatch |
 | g                    | [0.0 - 1.0]                                | green color value of the color swatch |
@@ -289,6 +338,7 @@ It's a table with arguments:
 | OnLeave              | [function(self, arg1, arg2)]               | handler OnLeave |
 | tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
 | OnTooltipShow        | [function(self, tooltipFrame, arg1, arg2)] | handler tooltip show |
+| widgets              | [table]                                    | A table of widgets, that adds mini buttons to the button, looks like <pre>{<br>  {<br>    width = [nil, number], -- width of widget, default 16<br>    height = [nil, number], -- height of widget, default 16<br>    icon = [texture], -- An icon for the widget<br>    iconInfo = [nil, table], -- [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)<br>    OnClick = [function(infoBtn, arg1, arg2)] -- The function that is called when you click the button<br>  },<br>}</pre> |
 | customFrame          | [frame]                                    | Allows this button to be a completely custom frame |
 | fixedWidth           | [nil, true]                                | If nil then custom frame is stretched |
 | OnLoad               | [function(customFrame)]                    | Function called when the custom frame is attached |
