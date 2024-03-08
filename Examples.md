@@ -204,7 +204,7 @@ end)
 
 local border = lsfdd:CreateMediaBorderButton(parentFrame, 120) -- BORDER
 border:SetPoint("TOPLEFT", background, "BOTTOMLEFT", 0, -10)
-border:ddSetSelectedValue("None")
+border:ddSetSelectedValue(media:Fetch("background", currentValue))
 border:ddSetOnSelectedFunc(function(value)
   local texture = media:Fetch("background", value)
   print(value, texture)
@@ -213,7 +213,7 @@ end)
 
 local statusbar = lsfdd:CreateMediaStatusbarButton(parentFrame, 120) -- STATUSBAR
 statusbar:SetPoint("TOPLEFT", border, "BOTTOMLEFT", 0, -10)
-statusbar:ddSetSelectedValue("Blizzard")
+statusbar:ddSetSelectedValue(media:Fetch("background", currentValue))
 statusbar:ddSetOnSelectedFunc(function(value)
   local texture = media:Fetch("background", value)
   print(value, texture)
@@ -222,7 +222,7 @@ end)
 
 local font = lsfdd:CreateMediaFontButton(parentFrame, 120) -- FONT
 font:SetPoint("TOPLEFT", statusbar, "BOTTOMLEFT", 0, -10)
-font:ddSetSelectedValue("Friz Quadrata TT")
+font:ddSetSelectedValue(media:Fetch("background", currentValue))
 font:ddSetOnSelectedFunc(function(value)
   local selectedFont = media:Fetch("background", value)
   print(value, selectedFont)
@@ -231,7 +231,7 @@ end)
 
 local sound = lsfdd:CreateMediaSoundButton(parentFrame, 120) -- SOUND
 sound:SetPoint("TOPLEFT", font, "BOTTOMLEFT", 0, -10)
-sound:ddSetSelectedValue("None")
+sound:ddSetSelectedValue(media:Fetch("background", currentValue))
 sound:ddSetOnSelectedFunc(function(value)
   local selectedSound = media:Fetch("background", value)
   print(value, selectedSound)
