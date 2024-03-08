@@ -186,3 +186,54 @@ parentFrame:SetScript("OnMouseDown", function(self, button)
   menu:ddEasyMenu(menuList, "cursor", nil, nil, "menu")
 end)
 ```
+
+## Media Buttons (from LibSharedMedia-3.0)
+
+```lua
+local lsfdd = LibStub("LibSFDropDown-1.5")
+local media = LibStub("LibSharedMedia-3.0")
+
+local background = lsfdd:CreateMediaBackgroundButton(parentFrame, 120)
+background:SetPoint("TOPRIGHT", -20, -20)
+background:ddSetSelectedValue("None")
+background:ddSetOnSelectedFunc(function(value)
+  local texture = media:Fetch("background", value)
+  print(value, texture)
+end)
+
+
+local border = lsfdd:CreateMediaBorderButton(parentFrame, 120)
+border:SetPoint("TOPLEFT", background, "BOTTOMLEFT", 0, -10)
+border:ddSetSelectedValue("None")
+border:ddSetOnSelectedFunc(function(value)
+  local texture = media:Fetch("background", value)
+  print(value, texture)
+end)
+
+
+local statusbar = lsfdd:CreateMediaStatusbarButton(parentFrame, 120)
+statusbar:SetPoint("TOPLEFT", border, "BOTTOMLEFT", 0, -10)
+statusbar:ddSetSelectedValue("Blizzard")
+statusbar:ddSetOnSelectedFunc(function(value)
+  local texture = media:Fetch("background", value)
+  print(value, texture)
+end)
+
+
+local font = lsfdd:CreateMediaFontButton(parentFrame, 120)
+font:SetPoint("TOPLEFT", statusbar, "BOTTOMLEFT", 0, -10)
+font:ddSetSelectedValue("Friz Quadrata TT")
+font:ddSetOnSelectedFunc(function(value)
+  local selectedFont = media:Fetch("background", value)
+  print(value, selectedFont)
+end)
+
+
+local sound = lsfdd:CreateMediaSoundButton(parentFrame, 120)
+sound:SetPoint("TOPLEFT", font, "BOTTOMLEFT", 0, -10)
+sound:ddSetSelectedValue("None")
+sound:ddSetOnSelectedFunc(function(value)
+  local selectedSound = media:Fetch("background", value)
+  print(value, selectedSound)
+end)
+```
