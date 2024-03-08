@@ -109,11 +109,31 @@ Iterates the buttons of the specified search frame.
 lsfdd:CreateMenuStyle(name[, overwrite], frameFunc)
 ```
 Creates the menu style. Returns `true` if the style is created.
-| Arg       | Type                | Description            |
-| --------- | ------------------- | ---------------------- |
-| name      | string              | number of search frame |
+| Arg       | Type                | Description |
+| --------- | ------------------- | ----------- |
+| name      | string              | style name  |
 | overwrite | boolean             | rewrite if the style with the same name exists |
 | frameFunc | function(menuFrame) | the function that returns a style frame |
+<br>
+<br>
+
+```lua
+lsfdd:SetDefaultStyle(name)
+```
+Sets the default menu style.
+| Arg       | Type                | Description |
+| --------- | ------------------- | ----------- |
+| name      | string              | style name  |
+<br>
+<br>
+
+```lua
+lsfdd:SetMenuStyle(name)
+```
+Sets style with name "menu".
+| Arg       | Type                | Description |
+| --------- | ------------------- | ----------- |
+| name      | string              | style name  |
 <br>
 
 ## DropDownButtonMixin methods
