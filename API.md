@@ -45,6 +45,76 @@ Applies [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#d
 | ----- | ------------ | -------------------------------------------------------- |
 | frame | frame, table | the frame to which [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) will be applied   |
 <br>
+<br>
+
+```lua
+lsfdd:IterateCreatedButtons()
+```
+Iterates the created buttons.
+<br>
+<br>
+
+```lua
+lsfdd:IterateCreatedStretchButtons()
+```
+Iterates the created stretchable buttons.
+<br>
+<br>
+
+```lua
+lsfdd:GetMenu([level])
+```
+Returns the menu of the specified level.
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
+<br>
+<br>
+
+```lua
+lsfdd:IterateMenus()
+```
+Iterates the menus.
+<br>
+<br>
+
+```lua
+lsfdd:IterateMenuButtons([level])
+```
+Iterates the buttons of the specified menu level.
+| Arg   | Type   | Description |
+| ----- | ------ | ----------- |
+| level | number | menu level  |
+<br>
+<br>
+
+```lua
+lsfdd:IterateSearchFrames()
+```
+Iterates the search frames.
+<br>
+<br>
+
+```lua
+lsfdd:IterateSearchFrameButtons([num])
+```
+Iterates the buttons of the specified search frame.
+| Arg | Type   | Description            |
+| --- | ------ | ---------------------- |
+| num | number | number of search frame |
+<br>
+<br>
+
+```lua
+lsfdd:CreateMenuStyle(name[, overwrite], frameFunc)
+```
+Creates the menu style. Returns `true` if the style is created.
+| Arg       | Type                | Description            |
+| --------- | ------------------- | ---------------------- |
+| name      | string              | number of search frame |
+| overwrite | boolean             | rewrite if the style with the same name exists |
+| frameFunc | function(menuFrame) | the function that returns a style frame |
+<br>
 
 ## DropDownButtonMixin methods
 
