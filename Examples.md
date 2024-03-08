@@ -202,7 +202,6 @@ background:ddSetOnSelectedFunc(function(value)
   -- some code
 end)
 
-
 local border = lsfdd:CreateMediaBorderButton(parentFrame, 120) -- BORDER
 border:SetPoint("TOPLEFT", background, "BOTTOMLEFT", 0, -10)
 border:ddSetSelectedValue("None")
@@ -211,7 +210,6 @@ border:ddSetOnSelectedFunc(function(value)
   print(value, texture)
   -- some code
 end)
-
 
 local statusbar = lsfdd:CreateMediaStatusbarButton(parentFrame, 120) -- STATUSBAR
 statusbar:SetPoint("TOPLEFT", border, "BOTTOMLEFT", 0, -10)
@@ -222,7 +220,6 @@ statusbar:ddSetOnSelectedFunc(function(value)
   -- some code
 end)
 
-
 local font = lsfdd:CreateMediaFontButton(parentFrame, 120) -- FONT
 font:SetPoint("TOPLEFT", statusbar, "BOTTOMLEFT", 0, -10)
 font:ddSetSelectedValue("Friz Quadrata TT")
@@ -231,7 +228,6 @@ font:ddSetOnSelectedFunc(function(value)
   print(value, selectedFont)
   -- some code
 end)
-
 
 local sound = lsfdd:CreateMediaSoundButton(parentFrame, 120) -- SOUND
 sound:SetPoint("TOPLEFT", font, "BOTTOMLEFT", 0, -10)
