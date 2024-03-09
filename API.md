@@ -378,14 +378,15 @@ Sets and opens the menu from the menuList table.
 ##  Icon info table
 
 It's a table with arguments:
-| Arg          | Value       | Description                 |
-| -------------| ----------- | --------------------------- |
-| tCoordLeft   | [0.0 - 1.0] | left for SetTexCoord func   |
-| tCoordRight  | [0.0 - 1.0] | right for SetTexCoord func  |
-| tCoordTop    | [0.0 - 1.0] | top for SetTexCoord func    |
-| tCoordBottom | [0.0 - 1.0] | bottom for SetTexCoord func |
-| tSizeX       | [number]    | icon width                  |
-| tSizeY       | [number]    | icon height                 |
+| Arg          | Value         | Description                 |
+| -------------| ------------- | --------------------------- |
+| tCoordLeft   | [0.0 - 1.0]   | left for SetTexCoord func   |
+| tCoordRight  | [0.0 - 1.0]   | right for SetTexCoord func  |
+| tCoordTop    | [0.0 - 1.0]   | top for SetTexCoord func    |
+| tCoordBottom | [0.0 - 1.0]   | bottom for SetTexCoord func |
+| tSizeX       | [number]      | icon width                  |
+| tSizeY       | [number]      | icon height                 |
+| tWrap        | [nil, string] | horizontal wrapping type from SetTexture function |
 <br>
 
 ## Info table
