@@ -240,6 +240,16 @@ Hooks the `OnHide` event from the `frame` or `self` to close the menu.
 <br>
 
 ```lua
+button:ddSetMenuButtonHeight(height)
+```
+Sets the height of the menu button
+| Arg    | Type   | Description                     |
+| ------ | ------ | ------------------------------- |
+| height | number | menu button height (default 20) |
+<br>
+<br>
+
+```lua
 button:ddSetMaxHeight(height)
 ```
 Sets the maximum height of the menu if the menu is higher then scrolling is added.
@@ -378,15 +388,19 @@ Sets and opens the menu from the menuList table.
 ##  Icon info table
 
 It's a table with arguments:
-| Arg          | Value         | Description                 |
-| -------------| ------------- | --------------------------- |
-| tCoordLeft   | [0.0 - 1.0]   | left for SetTexCoord func   |
-| tCoordRight  | [0.0 - 1.0]   | right for SetTexCoord func  |
-| tCoordTop    | [0.0 - 1.0]   | top for SetTexCoord func    |
-| tCoordBottom | [0.0 - 1.0]   | bottom for SetTexCoord func |
-| tSizeX       | [number]      | icon width                  |
-| tSizeY       | [number]      | icon height                 |
+| Arg          | Value         | Description                   |
+| -------------| ------------- | ----------------------------- |
+| tCoordLeft   | [0.0 - 1.0]   | left for SetTexCoord func     |
+| tCoordRight  | [0.0 - 1.0]   | right for SetTexCoord func    |
+| tCoordTop    | [0.0 - 1.0]   | top for SetTexCoord func      |
+| tCoordBottom | [0.0 - 1.0]   | bottom for SetTexCoord func   |
+| tSizeX       | [number]      | icon width                    |
+| tSizeY       | [number]      | icon height                   |
 | tWrap        | [nil, string] | horizontal wrapping type from SetTexture function |
+| r            | [0.0 - 1.0]   |  -- r for SetVertexColor func |
+| g            | [0.0 - 1.0]   |  -- g for SetVertexColor func |
+| b            | [0.0 - 1.0]   |  -- b for SetVertexColor func |
+| a            | [0.0 - 1.0]   |  -- a for SetVertexColor func |
 <br>
 
 ## Info table
