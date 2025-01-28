@@ -297,7 +297,7 @@ Sets the `value` that will be passed to the `initFunction` function if the `valu
 <br>
 
 ```lua
-button:ddToggle(level, value, anchorFrame[, xOffset, yOffset])
+button:ddToggle(level, value, anchorFrame[, point][, rPoint][, xOffset[, yOffset]])
 ```
 Openes / closes the menu.
 | Arg         | Type              | Description                                                  |
@@ -305,6 +305,8 @@ Openes / closes the menu.
 | level       | number            | menu level                                                   |
 | value       | optional          | the value that will be passed to the function `initFunction` |
 | anchorFrame | frame or "cursor" | anchor frame for the menu                                    |
+| point       | string            | point of frame                                               |
+| rPoint      | string            | point of relative frame                                      |
 | xOffset     | number            | x-offset from `anchorFrame`                                  |
 | yOffset     | number            | y-offset form `anchorFrame`                                  |
 <br>
