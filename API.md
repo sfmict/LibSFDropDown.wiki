@@ -25,6 +25,17 @@ Creates a button with [DropDownButtonMixin](https://github.com/sfmict/LibSFDropD
 <br>
 
 ```lua
+local button = lsfdd:CreateModernButton([parent[, width]])
+```
+Creates a button with [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) applied.
+| Arg    | Type   | Description              |
+| ------ | ------ | ------------------------ |
+| parent | frame  | the parent of the button |
+| width  | number | the width of the button  |
+<br>
+<br>
+
+```lua
 local button = lsfdd:CreateStretchButton([parent[, width[, height[, wrap]]]])
 ```
 Creates a stretch button with [DropDownButtonMixin](https://github.com/sfmict/LibSFDropDown/wiki/API#dropdownbuttonmixin-methods) applied.
