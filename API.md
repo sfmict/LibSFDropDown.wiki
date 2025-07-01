@@ -177,7 +177,7 @@ Sets the text and icon for the button.
 | Arg        | Type            | Description                     |
 | ---------- | --------------- | ------------------------------- |
 | text       | string          | text that's set to the button   |
-| icon       | string, number  | path to icon or iconID          |
+| icon       | string, number  | path to icon or iconID or atlas |
 | iconInfo   | table           | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table) |
 | iconOnly   | boolean         | stretches the texture to the width of the button |
 | fontObject | fontObject      | the font object for button text |
@@ -434,7 +434,7 @@ It's a table with arguments:
 | keepShownOnClick     | [nil, true]                                | don't hide the dropdownlist after a button is clicked |
 | arg1                 | [optional]                                 | this is the first argument used by info.func |
 | arg2                 | [optional]                                 | this is the second argument used by info.func |
-| icon                 | [texture]                                  | an icon for the button |
+| icon                 | [texture]                                  | an icon or an atlas for the button |
 | iconOnly             | [nil, true]                                | stretches the texture to the width of the button |
 | iconInfo             | [table]                                    | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table) |
 | indent               | [number]                                   | number of pixels to pad the button on the left side |
@@ -456,7 +456,7 @@ It's a table with arguments:
 | OnLeave              | [function(self, arg1, arg2)]               | handler OnLeave |
 | tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
 | OnTooltipShow        | [function(self, tooltipFrame, arg1, arg2)] | handler tooltip show |
-| widgets              | [table]                                    | A table of widgets, that adds mini buttons to the button, looks like <pre>{<br>  {<br>    width = [nil, number], -- width of widget, default 16<br>    height = [nil, number], -- height of widget, default 16<br>    icon = [texture], -- An icon for the widget<br>    iconInfo = [nil, table], -- [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)<br>    OnClick = [function(infoBtn, arg1, arg2)] -- The function that is called when you click the button<br>    OnEnter = [function(infoBtn, arg1, arg2)] -- Handler OnEnter<br>    OnLeave = [function(infoBtn, arg1, arg2)] -- Handler OnLeave<br>    OnTooltipShow = [function(infoBtn, tooltipFrame, arg1, arg2)] -- Handler tooltip show<br>  },<br>}</pre> |
+| widgets              | [table]                                    | A table of widgets, that adds mini buttons to the button, looks like <pre>{<br>  {<br>    width = [nil, number], -- width of widget, default 16<br>    height = [nil, number], -- height of widget, default 16<br>    icon = [texture], -- An icon or an atlas for the widget<br>    iconInfo = [nil, table], -- [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)<br>    OnClick = [function(infoBtn, arg1, arg2)] -- The function that is called when you click the button<br>    OnEnter = [function(infoBtn, arg1, arg2)] -- Handler OnEnter<br>    OnLeave = [function(infoBtn, arg1, arg2)] -- Handler OnLeave<br>    OnTooltipShow = [function(infoBtn, tooltipFrame, arg1, arg2)] -- Handler tooltip show<br>  },<br>}</pre> |
 | customFrame          | [frame]                                    | Allows this button to be a completely custom frame |
 | fixedWidth           | [nil, true]                                | If nil then custom frame is stretched |
 | OnLoad               | [function(customFrame)]                    | Function called when the custom frame is attached |
