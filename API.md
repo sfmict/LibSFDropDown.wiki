@@ -66,6 +66,13 @@ Iterates the created buttons.
 <br>
 
 ```lua
+lsfdd:IterateCreatedModernButtons()
+```
+Iterates the created modern buttons.
+<br>
+<br>
+
+```lua
 lsfdd:IterateCreatedStretchButtons()
 ```
 Iterates the created stretchable buttons.
@@ -365,12 +372,26 @@ Adds a separator to the menu.
 <br>
 
 ```lua
+button:ddGetSeparatorInfo()
+```
+Returns separator info table.
+<br>
+<br>
+
+```lua
 button:ddAddSpace([level])
 ```
 Adds an empty line to the menu.
 | Arg   | Type   | Description |
 | ----- | ------ | ----------- |
 | level | number | menu level  |
+<br>
+<br>
+
+```lua
+button:ddGetSpaceInfo([level])
+```
+Returns space info table.
 <br>
 <br>
 
@@ -432,8 +453,8 @@ It's a table with arguments:
 | hasArrow             | [nil, true]                                | show the expand arrow for multilevel menus |
 | hasArrowUp           | [nil, true]                                | the same as `hasArrow` but opens the menu up |
 | keepShownOnClick     | [nil, true]                                | don't hide the dropdownlist after a button is clicked |
-| arg1                 | [optional]                                 | this is the first argument used by info.func |
-| arg2                 | [optional]                                 | this is the second argument used by info.func |
+| arg1                 | [optional]                                 | this is the first argument used by `info.func` |
+| arg2                 | [optional]                                 | this is the second argument used by `info.func` |
 | icon                 | [texture]                                  | an icon or an atlas for the button |
 | iconOnly             | [nil, true]                                | stretches the texture to the width of the button |
 | iconInfo             | [table]                                    | [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table) |
@@ -451,14 +472,25 @@ It's a table with arguments:
 | opacityFunc          | [function]                                 | function called by the opacity slider when you change its value |
 | cancelFunc           | [function(previousValues)]                 | function called by the colorpicker when you click the cancel button (it takes the previous values as its argument) |
 | justifyH             | [nil, "CENTER", "RIGHT"]                   | justify button text |
-| fontObject           | [font]                                     | the font object replacement for Normal and Highlight |
-| OnEnter              | [function(self, arg1, arg2)]               | handler OnEnter |
-| OnLeave              | [function(self, arg1, arg2)]               | handler OnLeave |
+| fontObject           | [fontObject]                               | the font object replacement for Normal and Highlight |
+| rightFontObject      | [fontObject]                               | the font object replacement for `info.rightText` |
+| font                 | [font]                                     | the font replacement for Normal and HighLight
+| rightFont            | [font]                                     | the font replacement for `info.rightText`
+| OnEnter              | [function(self, arg1, arg2)]               | handler `OnEnter` |
+| OnLeave              | [function(self, arg1, arg2)]               | handler `OnLeave` |
 | tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
 | OnTooltipShow        | [function(self, tooltipFrame, arg1, arg2)] | handler tooltip show |
+| ---                  | ---                                        | --- |
 | widgets              | [table]                                    | A table of widgets, that adds mini buttons to the button, looks like <pre>{<br>  {<br>    width = [nil, number], -- width of widget, default 16<br>    height = [nil, number], -- height of widget, default 16<br>    icon = [texture], -- An icon or an atlas for the widget<br>    iconInfo = [nil, table], -- [icon info table](https://github.com/sfmict/LibSFDropDown/wiki/API#icon-info-table)<br>    OnClick = [function(infoBtn, arg1, arg2)] -- The function that is called when you click the button<br>    OnEnter = [function(infoBtn, arg1, arg2)] -- Handler OnEnter<br>    OnLeave = [function(infoBtn, arg1, arg2)] -- Handler OnLeave<br>    OnTooltipShow = [function(infoBtn, tooltipFrame, arg1, arg2)] -- Handler tooltip show<br>  },<br>}</pre> |
+| ---                  | ---                                        | --- |
 | customFrame          | [frame]                                    | Allows this button to be a completely custom frame |
 | fixedWidth           | [nil, true]                                | If nil then custom frame is stretched |
 | OnLoad               | [function(customFrame)]                    | Function called when the custom frame is attached |
+| ---                  | ---                                        | --- |
+| search               | [function(searchString, infoText, infoRightText, btnInfo, highlightColorCode, defaultFunc)] | Optional custom search function, must return `true/false, textHighlighted/nil, rightTextHighlighted/nil` |
+| highlightColor       | [nil, hex color]                           | A color for highlighted found text, default `ffd200` |
 | hideSearch           | [nil, true]                                | Remove SearchBox if info.list displays as scroll menu |
+| autoFocus            | [nil, true]                                | Auto focus SearchBox if it's visible |
+| listMaxSize          | [nil, number]                              | Number of max size info.list, after a scroll frame is added, default `20` |
+| searchAlways         | [nil, true]                                | Always displays search, regardless of list size |
 | list                 | [table]                                    | the table of info buttons, if there are more than 20 buttons, a scroll frame is added |
