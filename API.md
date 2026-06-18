@@ -473,9 +473,11 @@ It's a table with arguments:
 | cancelFunc           | [function(previousValues)]                 | function called by the colorpicker when you click the cancel button (it takes the previous values as its argument) |
 | justifyH             | [nil, "CENTER", "RIGHT"]                   | justify button text |
 | fontObject           | [fontObject]                               | the font object replacement for Normal and Highlight |
+| disabledFontObject   | [fontObject]                               | the font object replacement for `info.disabled` |
 | rightFontObject      | [fontObject]                               | the font object replacement for `info.rightText` |
-| font                 | [font]                                     | the font replacement for Normal and HighLight
-| rightFont            | [font]                                     | the font replacement for `info.rightText`
+| font                 | [font]                                     | the font replacement for Normal and HighLight |
+| disabledFont         | [font]                                     | The font replacement for `info.disabled` |
+| rightFont            | [font]                                     | the font replacement for `info.rightText` |
 | OnEnter              | [function(self, arg1, arg2)]               | handler `OnEnter` |
 | OnLeave              | [function(self, arg1, arg2)]               | handler `OnLeave` |
 | tooltipWhileDisabled | [nil, true]                                | show the tooltip, even when the button is disabled |
