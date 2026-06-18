@@ -431,10 +431,10 @@ It's a table with arguments:
 | tSizeX       | [number]      | icon width                    |
 | tSizeY       | [number]      | icon height                   |
 | tWrap        | [nil, string] | horizontal wrapping type from SetTexture function |
-| r            | [0.0 - 1.0]   |  -- r for SetVertexColor func |
-| g            | [0.0 - 1.0]   |  -- g for SetVertexColor func |
-| b            | [0.0 - 1.0]   |  -- b for SetVertexColor func |
-| a            | [0.0 - 1.0]   |  -- a for SetVertexColor func |
+| r            | [0.0 - 1.0]   | r for SetVertexColor func |
+| g            | [0.0 - 1.0]   | g for SetVertexColor func |
+| b            | [0.0 - 1.0]   | b for SetVertexColor func |
+| a            | [0.0 - 1.0]   | a for SetVertexColor func |
 <br>
 
 ## Info table
@@ -476,7 +476,7 @@ It's a table with arguments:
 | disabledFontObject   | [fontObject]                               | the font object replacement for `info.disabled` |
 | rightFontObject      | [fontObject]                               | the font object replacement for `info.rightText` |
 | font                 | [font]                                     | the font replacement for Normal and HighLight |
-| disabledFont         | [font]                                     | The font replacement for `info.disabled` |
+| disabledFont         | [font]                                     | the font replacement for `info.disabled` |
 | rightFont            | [font]                                     | the font replacement for `info.rightText` |
 | OnEnter              | [function(self, arg1, arg2)]               | handler `OnEnter` |
 | OnLeave              | [function(self, arg1, arg2)]               | handler `OnLeave` |
